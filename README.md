@@ -49,6 +49,4 @@ Key Vault and Log Analytics monitoring.
 
 Cisco Certified Support Technician Cybersecurity · Fortinet Certified Associate Cybersecurity
 
-### Contact
 
-[LinkedIn](https://www.linkedin.com/in/alexander-vladimirov1)
