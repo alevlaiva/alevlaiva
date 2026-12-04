@@ -1,12 +1,16 @@
+<img src="./wave-top.svg" alt="" width="100%"/>
+
 # Alexander Vladimirov Ivanov
 
 **Junior System Administrator** · Valencia, Spain
+
+## <img src="./h-about.svg" alt="About Me" height="36"/>
 
 Junior system administrator with experience in Linux, Windows and virtualization, moving toward cloud support with Azure.
 During my internship at Solutel I administered a 3-node Proxmox cluster with HA, deployed a SIEM and monitoring stack
 with Docker (Wazuh, Graylog and Grafana), and resolved incidents through Jira.
 
-### Tech stack
+## <img src="./h-stack.svg" alt="Tech Stack" height="36"/>
 
 <table align="center">
 <tbody><tr>
@@ -38,15 +42,15 @@ with Docker (Wazuh, Graylog and Grafana), and resolved incidents through Jira.
 </tr></tbody>
 </table>
 
-### Currently building
+## <img src="./h-building.svg" alt="Currently Building" height="36"/>
 
 **Infrastructure with Terraform and CI/CD on Azure** *(in progress)*<br>
 Two nginx VMs behind a Load Balancer across availability zones, SSH only through Azure Bastion,
 an Azure Pipelines workflow with plan and manual approval, OIDC with no stored secrets,
 Key Vault and Log Analytics monitoring.
 
-### Certifications
+## <img src="./h-certs.svg" alt="Certifications" height="36"/>
 
 Cisco Certified Support Technician Cybersecurity · Fortinet Certified Associate Cybersecurity
 
-
+<img src="./wave-bottom.svg" alt="" width="100%"/>
