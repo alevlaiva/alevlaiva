@@ -1,9 +1,5 @@
 <img src="./wave-top.svg" alt="" width="100%"/>
 
-# Alexander Vladimirov Ivanov
-
-**Junior System Administrator** · Valencia, Spain
-
 ## <img src="./h-about.svg" alt="About Me" height="36"/>
 
 Junior system administrator with experience in Linux, Windows and virtualization, moving toward cloud support with Azure.
