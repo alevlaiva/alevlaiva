@@ -49,3 +49,5 @@ I wanted to learn enterprise patterns by building them: least privilege, no stor
 
 - [Cisco Certified Support Technician Cybersecurity](https://www.credly.com/badges/30d65929-4220-450a-8f04-8a9f5aef1b9d/public_url)
 - [Fortinet Certified Associate Cybersecurity](https://www.credly.com/badges/3858d09d-c4cd-4689-bfe3-982a3b76177b/public_url)
+
+<img src="./footer-cloud.svg" alt="An airship flying over a sea of clouds, away from a distant citadel" width="100%"/>
