@@ -2,9 +2,22 @@
 
 ## About Me
 
-Junior system administrator with experience in Linux, Windows and virtualization, moving toward cloud support with Azure.
-During my internship at Solutel I administered a 3-node Proxmox cluster with HA, deployed a SIEM and monitoring stack
-with Docker (Wazuh, Graylog and Grafana), and resolved incidents through Jira.
+I come from systems administration: Linux, Windows, Active Directory and virtualization. During my internship at Solutel I administered a 3-node Proxmox cluster with high availability, and centralized the logs of a client's three sites with Graylog, Wazuh and Grafana. The custom detection rules I wrote there caught a brute-force attempt against a client.
+
+Now I'm taking that experience to the cloud. I built [Azure Secure Infrastructure](https://github.com/alevlaiva/azure-secure-infrastructure) with Terraform and Azure DevOps, following the same ideas I care about as a sysadmin: least privilege, no passwords lying around, and knowing when something breaks before someone has to tell me.
+
+In my free time I enjoy learning new tech, and the way I learn best is by building it myself.
+
+## Featured Project
+
+**[Azure Secure Infrastructure](https://github.com/alevlaiva/azure-secure-infrastructure)**<br>
+A website on two servers in Azure, built with Terraform and deployed through an Azure DevOps pipeline.
+
+- **No stored secrets:** the pipeline signs in to Azure with a short-lived token (OIDC), so there's no password or key to leak.
+- **It survives losing a server:** the two VMs are in different availability zones behind a Load Balancer. I stopped one and the other kept answering.
+- **No public SSH:** the VMs have no public IP, and I only get in through Azure Bastion with my Microsoft Entra ID account.
+- **It tells me when it breaks:** I stopped the web servers on purpose to test the Azure Monitor alerts, and they fired. They're configured to reach me by email and Slack.
+- **Nothing is deployed without review:** every infrastructure change is scanned and planned first, and then waits for my approval.
 
 ## Tech Stack
 
@@ -32,13 +45,7 @@ with Docker (Wazuh, Graylog and Grafana), and resolved incidents through Jira.
 </tr></tbody>
 </table>
 
-## Currently Building
-
-**Infrastructure with Terraform and CI/CD on Azure** *(in progress)*<br>
-Two nginx VMs behind a Load Balancer across availability zones, SSH only through Azure Bastion,
-an Azure Pipelines workflow with plan and manual approval, OIDC with no stored secrets,
-Key Vault and Log Analytics monitoring.
-
 ## Certifications
 
-Cisco Certified Support Technician Cybersecurity · Fortinet Certified Associate Cybersecurity
+- [Cisco Certified Support Technician Cybersecurity](https://www.credly.com/badges/30d65929-4220-450a-8f04-8a9f5aef1b9d/public_url)
+- [Fortinet Certified Associate Cybersecurity](https://www.credly.com/badges/3858d09d-c4cd-4689-bfe3-982a3b76177b/public_url)
