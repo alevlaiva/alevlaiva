@@ -2,16 +2,16 @@
 
 ## About Me
 
-I come from systems administration: Linux, Windows, Active Directory and virtualization. During my internship at Solutel I administered a 3-node Proxmox cluster with high availability, and centralized the logs of a client's three sites with Graylog, Wazuh and Grafana. The custom detection rules I wrote there caught a brute-force attempt against a client.
+Junior sysadmin with experience in Proxmox administration, network and firewall configuration, container deployment and log centralization for a client's three sites, all during my internship at Solutel.
 
-Now I'm taking that experience to the cloud. I built [Azure Secure Infrastructure](https://github.com/alevlaiva/azure-secure-infrastructure) with Terraform and Azure DevOps, following the same ideas I care about as a sysadmin: least privilege, no passwords lying around, and knowing when something breaks before someone has to tell me.
+The latest project I built was in the cloud. I deployed infrastructure on Azure with Terraform through Azure Pipelines, using OIDC so the pipeline doesn't store any credentials.
 
-In my free time I enjoy learning new tech, and the way I learn best is by building it myself.
+In my free time I like picking a technology I don't know and building something real with it.
 
 ## Featured Project
 
 **[Azure Secure Infrastructure](https://github.com/alevlaiva/azure-secure-infrastructure)**<br>
-A website on two servers in Azure, built with Terraform and deployed through an Azure DevOps pipeline.
+I wanted to learn enterprise patterns by building them: least privilege, no stored credentials, high availability and monitoring. So I built a web tier on Azure that uses all of them, written in Terraform and deployed through Azure Pipelines.
 
 - **No stored secrets:** the pipeline signs in to Azure with a short-lived token (OIDC), so there's no password or key to leak.
 - **It survives losing a server:** the two VMs are in different availability zones behind a Load Balancer. I stopped one and the other kept answering.
